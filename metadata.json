@@ -1,0 +1,8 @@
+{
+  "name": "MeetMind AI",
+  "description": "Intelligent Meeting-to-Action Assistant powered by Gemini AI for summaries, decisions, action items, deadlines, and clarification tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
